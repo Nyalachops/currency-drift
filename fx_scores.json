@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-11",
- "week": "2026-12-11",
+ "as_of": "2026-12-18",
+ "week": "2026-12-18",
  "base": "SGD",
  "version": "1.0",
  "drift_churn": 8,
@@ -15,7 +15,7 @@
  ],
  "tiles": {
   "increase": "JPY",
-  "watch": "MYR",
+  "watch": "ZAR",
   "reduce": "CHF"
  },
  "currencies": {
@@ -31,48 +31,48 @@
    "sgd_per_unit": 1.0
   },
   "USD": {
-   "trend": 8,
+   "trend": 7,
    "carry": 6,
    "value": 3,
    "comp": 0.5,
    "rank": 4,
-   "wk": -0.02,
+   "wk": 0.43,
    "pegged": false,
-   "carry_rate_pct": 3.875,
-   "sgd_per_unit": 1.2961258797454407
+   "carry_rate_pct": 4.125,
+   "sgd_per_unit": 1.3016596160104132
   },
   "EUR": {
    "trend": 2,
    "carry": 4,
    "value": 5,
-   "comp": -1.4,
+   "comp": -1.2,
    "rank": 9,
-   "wk": 0.16,
+   "wk": -0.65,
    "pegged": false,
    "carry_rate_pct": 2.5,
-   "sgd_per_unit": 1.4024065296048018
+   "sgd_per_unit": 1.3933010087499302
   },
   "GBP": {
    "trend": 4,
    "carry": 6,
    "value": 3,
-   "comp": -0.7,
+   "comp": -0.8,
    "rank": 7,
-   "wk": 0.05,
+   "wk": -0.82,
    "pegged": false,
    "carry_rate_pct": 4.0,
-   "sgd_per_unit": 1.6794303372296118
+   "sgd_per_unit": 1.6656672663068826
   },
   "JPY": {
-   "trend": 5,
+   "trend": 6,
    "carry": 3,
    "value": 10,
-   "comp": 2.1,
+   "comp": 2.4,
    "rank": 1,
-   "wk": -0.11,
+   "wk": 0.24,
    "pegged": false,
    "carry_rate_pct": 1.25,
-   "sgd_per_unit": 0.00804052424218059
+   "sgd_per_unit": 0.008059966148142179
   },
   "CHF": {
    "trend": 2,
@@ -80,43 +80,43 @@
    "value": 5,
    "comp": -2.0,
    "rank": 10,
-   "wk": -0.64,
+   "wk": -0.61,
    "pegged": false,
    "carry_rate_pct": 0.0,
-   "sgd_per_unit": 1.5084548896565249
+   "sgd_per_unit": 1.4992953311943387
   },
   "CNY": {
    "trend": 8,
    "carry": 5,
    "value": 6,
-   "comp": 1.5,
+   "comp": 1.2,
    "rank": 3,
-   "wk": -0.17,
+   "wk": 0.08,
    "pegged": false,
    "carry_rate_pct": 3.0,
-   "sgd_per_unit": 0.19401276604000542
+   "sgd_per_unit": 0.19417098697112678
   },
   "HKD": {
    "trend": null,
    "carry": 7,
    "value": null,
-   "comp": 1.6,
+   "comp": 1.8,
    "rank": 2,
-   "wk": -0.01,
+   "wk": 0.4,
    "pegged": true,
-   "carry_rate_pct": 4.25,
-   "sgd_per_unit": 0.16547250674300465
+   "carry_rate_pct": 4.5,
+   "sgd_per_unit": 0.16612951456955843
   },
   "MYR": {
-   "trend": 5,
+   "trend": 6,
    "carry": 5,
    "value": 4,
    "comp": -0.4,
    "rank": 6,
-   "wk": 0.34,
+   "wk": 0.12,
    "pegged": false,
    "carry_rate_pct": 2.75,
-   "sgd_per_unit": 0.31059758976270346
+   "sgd_per_unit": 0.31095494262881307
   },
   "ZAR": {
    "trend": 1,
@@ -124,10 +124,10 @@
    "value": 4,
    "comp": -0.1,
    "rank": 5,
-   "wk": 0.07,
+   "wk": -0.97,
    "pegged": false,
    "carry_rate_pct": 7.25,
-   "sgd_per_unit": 0.07417847340701729
+   "sgd_per_unit": 0.07345703498024006
   }
  }
 }
