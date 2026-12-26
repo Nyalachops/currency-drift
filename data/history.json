@@ -2861,5 +2861,92 @@
    "ZAR left top 3",
    "ZAR flipped negative"
   ]
+ },
+ {
+  "week": "2026-12-25",
+  "rows": {
+   "SGD": {
+    "trend": 6,
+    "carry": 3,
+    "value": 3,
+    "comp": -1.0,
+    "rank": 8,
+    "wk": 0.0
+   },
+   "USD": {
+    "trend": 7,
+    "carry": 6,
+    "value": 4,
+    "comp": 0.7,
+    "rank": 4,
+    "wk": -0.2
+   },
+   "EUR": {
+    "trend": 2,
+    "carry": 4,
+    "value": 6,
+    "comp": -1.0,
+    "rank": 9,
+    "wk": -0.28
+   },
+   "GBP": {
+    "trend": 4,
+    "carry": 6,
+    "value": 5,
+    "comp": 0.1,
+    "rank": 6,
+    "wk": -0.36
+   },
+   "JPY": {
+    "trend": 6,
+    "carry": 3,
+    "value": 10,
+    "comp": 2.1,
+    "rank": 1,
+    "wk": -0.48
+   },
+   "CHF": {
+    "trend": 3,
+    "carry": 1,
+    "value": 3,
+    "comp": -2.8,
+    "rank": 10,
+    "wk": 0.2
+   },
+   "CNY": {
+    "trend": 8,
+    "carry": 5,
+    "value": 3,
+    "comp": 0.4,
+    "rank": 5,
+    "wk": 0.17
+   },
+   "HKD": {
+    "trend": null,
+    "carry": 6,
+    "value": null,
+    "comp": 1.5,
+    "rank": 2,
+    "wk": -0.23
+   },
+   "MYR": {
+    "trend": 6,
+    "carry": 5,
+    "value": 3,
+    "comp": -0.5,
+    "rank": 7,
+    "wk": 0.45
+   },
+   "ZAR": {
+    "trend": 0,
+    "carry": 10,
+    "value": 7,
+    "comp": 1.2,
+    "rank": 3,
+    "wk": -0.37
+   }
+  },
+  "churn": 2,
+  "alerts": []
  }
 ]
